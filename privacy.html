@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy notice · BeforeBuild for Jira</title>
+<style>
+:root { color-scheme: light; font-family: system-ui, -apple-system, sans-serif; color: #1b2b48; background: #f4f6fa; }
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.65; }
+header, main, footer { max-width: 48rem; margin-inline: auto; padding-inline: clamp(1.15rem, 5vw, 3rem); }
+header { display: flex; align-items: center; justify-content: space-between; padding-block: 1.2rem; border-bottom: 1px solid #ccd4e2; }
+.brand { font-size: 1rem; font-weight: 750; letter-spacing: -.025em; }
+nav { display: flex; gap: 1rem; }
+a { color: #244d97; text-underline-offset: .15em; }
+a:focus-visible { outline: 3px solid #244d97; outline-offset: .2em; }
+main { padding-top: 2.6rem; padding-bottom: 2.4rem; background: white; }
+h1, h2 { line-height: 1.2; letter-spacing: -.035em; color: #192a46; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 0 0 .8rem; }
+h2 { font-size: 1.35rem; margin: 2rem 0 .6rem; }
+p, ol { margin: 0 0 .85rem; }
+li { margin-bottom: .5rem; }
+code { font-size: .94em; overflow-wrap: anywhere; }
+footer { padding-block: 1rem; font-size: .85rem; color: #52627a; }
+@media (max-width: 30rem) { header { flex-wrap: wrap; gap: .5rem; } }
+</style>
+</head>
+<body>
+<header><span class="brand">BeforeBuild for Jira</span><nav aria-label="Help pages"><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></header>
+<main>
+<h1>Privacy notice</h1>
+<p>BeforeBuild helps a Jira team review the markets, payment flows, data handling and customer policies described in a product plan. The review uses a bundled set of rules and official-source references.</p>
+<h2>What the Jira app uses</h2>
+<p>The issue panel reads the issue key, project, summary, description, issue type and update time through Jira as the signed-in user. The project page works with the selected project. The app checks Jira permissions before reading, saving or creating work.</p>
+<p>The service plan is evaluated in the browser as you edit it. Saving a review sends the chosen title, markets, launch date, plan, operating facts, policy excerpt and version, and any recorded decisions to Forge-hosted app storage. Decision records can include a named owner, date, note, evidence and source excerpts. The app stores the saving user’s Atlassian account ID, save time, rule version and revision. A save preserves a versioned copy of the review.</p>
+<h2>Who can see the review</h2>
+<p>Project-page drafts are shared within the project’s browse permissions. Access to an issue-panel review is checked against the issue as the current user. If you create a follow-up, the app copies relevant evidence and decision details into a Jira issue, stores a request identifier and records the linked issue ID. Access to the Jira work item follows its Jira permissions.</p>
+<p>The app includes a read-only tool for an enabled Atlassian agent connection. A request for a saved issue review checks access to that issue and can return the issue key, markets, recorded facts, questions, findings, owner, decision notes, source links, coverage and review version to the calling client. Consider who can read that client’s session before sharing its results.</p>
+<h2>Local preview, editor and external links</h2>
+<p>The standalone preview saves a draft in the browser’s local storage when you save it. An editor-context export includes the issue key where available, markets, service plan, policy text, facts, review date and rule version. Copying or downloading it creates another copy. The optional VS Code extension reads the exported <code>.beforebuild.json</code> in your workspace and analyzes supported edits locally. If you connect a coding agent to the local review tool, its client receives the review context returned by the tool.</p>
+<p>The Forge app declares Jira and app-storage permissions and has no app-defined external remote. Following a source link opens the referenced publisher’s website in your browser.</p>
+<h2>Changes, retention and questions</h2>
+<p>You can correct the current review by editing and saving it. Earlier revisions are retained in Forge storage; replacing the current text does not erase those versions or update an existing Jira task. This release has no in-app command to purge its revision history. Atlassian manages Forge-hosted data through its <a href="https://developer.atlassian.com/platform/forge/storage-reference/hosted-storage-data-lifecycle/">storage lifecycle</a>, including after app removal.</p>
+<p>Ask your Jira administrator for help with access, correction or deletion of hosted data and Jira tasks. For a request involving private information, the administrator can use the installation contact channel. General questions about this notice can be raised at <a href="https://github.com/openai-lover/beforebuild-support/issues">BeforeBuild public support issues</a>. Include only information suitable for a public page. Remove local export files, clear the standalone preview’s browser storage and manage agent transcripts through the systems where those copies are held. <a href="support.html">Support and request routing</a>.</p>
+</main>
+<footer>Updated 2 December 2026</footer>
+</body>
+</html>
